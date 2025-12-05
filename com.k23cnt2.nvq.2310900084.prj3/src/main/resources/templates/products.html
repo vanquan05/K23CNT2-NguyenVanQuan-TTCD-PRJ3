@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Nội Thất Quân AP - Danh sách sản phẩm</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+          crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <!-- CSS riêng -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<!-- ========== HEADER TRÊN CÙNG ========== -->
+<header class="nt-header">
+    <div class="nt-header-top d-flex align-items-center justify-content-between px-5">
+        <div class="d-flex align-items-center gap-2">
+            <span class="nt-brand">Nội Thất Quân AP</span>
+        </div>
+
+        <form class="nt-search d-flex align-items-center">
+            <input type="text" class="form-control nt-search-input"
+                   placeholder="Nhập để tìm kiếm sản phẩm bạn muốn">
+            <button type="submit" class="btn nt-search-btn">
+                <i class="bi bi-search"></i>
+            </button>
+        </form>
+
+        <div class="d-flex align-items-center gap-4 nt-top-right">
+            <a href="#" class="nt-top-link">
+                <i class="bi bi-gear-fill me-1"></i>Khuyến mãi
+            </a>
+            <a href="#" class="nt-top-link">
+                <i class="bi bi-cart3 me-1"></i><header class="nt-header">
+                <div class="nt-header-top d-flex align-items-center justify-content-between px-5">
+
+                    <!-- LOGO -->
+                    <div class="nt-logo">
+                        <a href="/">Nội Thất Quân AP</a>
+                    </div>
+
+                    <!-- SEARCH BAR -->
+                    <div class="nt-search-bar">
+                        <input type="text" placeholder="Nhập để tìm kiếm sản phẩm bạn muốn">
+                    </div>
+
+                    <!-- ==== CHÈN CART DROPDOWN TẠI ĐÂY ==== -->
+                    <div class="cart-wrapper">
+                        <div class="cart-icon" id="cartBtn">
+                            🛍 Giỏ hàng <span class="cart-count">0</span>
+                        </div>
+
+                        <div class="cart-dropdown" id="cartDropdown">
+                            <div class="cart-empty">
+                                <img src="https://cdn-icons-png.flaticon.com/512/102/102661.png" width="80">
+                                <p>Chưa có sản phẩm trong giỏ hàng.</p>
+
+                                <a href="/products" class="btn-back">QUAY TRỞ LẠI CỬA HÀNG</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ===================================== -->
+
+                </div>
+            </header>
+
+
+            </a>
+
+            <div class="nt-hotline">
+                <span class="nt-hotline-label">HOTLINE</span>
+                <span class="nt-hotline-phone">0775.345.2005</span>
+            </div>
+        </div>
+    </div>
+
+    <nav class="nt-menu">
+        <ul class="nt-menu-list">
+            <li><a href="#">SOFA</a></li>
+            <li><a href="#">BÀN TRÀ</a></li>
+            <li><a href="#">KỆ TIVI</a></li>
+            <li><a href="#">BÀN GHẾ ĂN</a></li>
+            <li><a href="#">GIƯỜNG NGỦ</a></li>
+            <li><a href="#">TỦ QUẦN ÁO</a></li>
+            <li><a href="#">TỦ GIÀY</a></li>
+            <li><a href="#">NỘI THẤT KHÁC</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ========== BANNER ĐỎ COMBO SOFA ========== -->
+<!-- ========== BANNER COMBO SOFA ========== -->
+<section class="nt-hero">
+
+    <!-- nút sang trái / phải -->
+    <button class="nt-hero-arrow nt-hero-arrow-left">
+        <i class="bi bi-chevron-left"></i>
+    </button>
+
+    <button class="nt-hero-arrow nt-hero-arrow-right">
+        <i class="bi bi-chevron-right"></i>
+    </button>
+
+    <!-- nội dung combo -->
+    <div class="nt-hero-inner d-flex justify-content-center align-items-center">
+
+        <!-- Sofa -->
+        <img th:src="@{/images/hero-sofa.jpg}"
+             alt="Sofa"
+             class="nt-hero-img">
+
+        <span class="nt-hero-plus">+</span>
+
+        <!-- Bàn -->
+        <img th:src="@{/images/hero-table.jpg}"
+             alt="Bàn"
+             class="nt-hero-img">
+
+        <span class="nt-hero-plus">+</span>
+
+        <!-- Đôn -->
+        <img th:src="@{/images/hero-stool.jpg}"
+             alt="Đôn"
+             class="nt-hero-img">
+
+    </div>
+
+    <!-- Giá + tiêu đề -->
+    <div class="nt-hero-text text-center">
+        <h1 class="nt-hero-title">COMBO</h1>
+        <h2 class="nt-hero-price">9.800.000₫</h2>
+    </div>
+
+</section>
+<!-- ========== END BANNER COMBO SOFA ========== -->
+
+
+<!-- ========== DÃY DANH MỤC (Ô VUÔNG VÀNG) ========== -->
+<section class="nt-category-strip">
+    <div class="container nt-category-wrapper">
+        <div class="nt-category-card">
+            <div class="nt-category-icon">
+                <i class="bi bi-tv"></i>
+            </div>
+            <div class="nt-category-title">Nội Thất<br>Phòng Khách</div>
+        </div>
+
+        <div class="nt-category-card">
+            <div class="nt-category-icon">
+                <i class="bi bi-table"></i>
+            </div>
+            <div class="nt-category-title">Nội Thất<br>Phòng Ăn</div>
+        </div>
+
+        <div class="nt-category-card">
+            <div class="nt-category-icon">
+                <i class="bi bi-moon-stars"></i>
+            </div>
+            <div class="nt-category-title">Nội Thất<br>Phòng Ngủ</div>
+        </div>
+
+        <div class="nt-category-card">
+            <div class="nt-category-icon">
+                <i class="bi bi-laptop"></i>
+            </div>
+            <div class="nt-category-title">Nội Thất<br>Phòng Làm Việc</div>
+        </div>
+
+        <div class="nt-category-card">
+            <div class="nt-category-icon">
+                <i class="bi bi-child"></i>
+            </div>
+            <div class="nt-category-title">Nội Thất<br>Trẻ Em</div>
+        </div>
+
+        <div class="nt-category-card">
+            <div class="nt-category-icon">
+                <i class="bi bi-grid-1x2"></i>
+            </div>
+            <div class="nt-category-title">Đồ<br>Trang Trí</div>
+        </div>
+
+        <div class="nt-category-card">
+            <div class="nt-category-icon">
+                <i class="bi bi-phone-vibrate"></i>
+            </div>
+            <div class="nt-category-title">Gọi Ngay<br>0775.345.205</div>
+        </div>
+    </div>
+</section>
+<!-- ======== ƯU ĐÃI KHÔNG THỂ BỎ LỠ ========= -->
+<section class="promo-wrapper container my-5">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="promo-title">
+            <span class="promo-title-bar"></span>
+            ƯU ĐÃI KHÔNG THỂ BỎ LỠ TẠI NỘI THẤT Quân AP
+        </h3>
+
+        <a href="#" class="text-decoration-none" style="color:#5a2d0c; font-weight:600;">Xem tất cả »</a>
+    </div>
+
+    <div class="row g-4">
+
+        <!-- ITEM 1 -->
+        <div class="col-md-3">
+            <div class="promo-card shadow-sm">
+                <img src="/images/hero-sofa.jpg" class="promo-img" alt="">
+                <h6 class="promo-name">Bộ Sofa Tân Cổ Điển Dát Vàng SB926-124</h6>
+                <p class="promo-price-new">LIÊN HỆ</p>
+            </div>
+        </div>
+
+        <!-- ITEM 2 -->
+        <div class="col-md-3">
+            <div class="promo-card shadow-sm">
+                <span class="promo-sale-tag">GIẢM 50%</span>
+                <img src="/images/hero-stool.jpg" class="promo-img" alt="">
+                <h6 class="promo-name">Sofa Da Góc 2 Băng SP0672-2-C1046</h6>
+                <p class="promo-price-new">19.500.000 đ</p>
+                <p class="promo-price-old">39.000.000 đ</p>
+            </div>
+        </div>
+
+        <!-- ITEM 3 -->
+        <div class="col-md-3">
+            <div class="promo-card shadow-sm">
+                <img src="/images/hero-table.jpg" class="promo-img" alt="">
+                <h6 class="promo-name">Bộ Sofa Góc Phong Cách Ý SF2216</h6>
+                <p class="promo-price-new">142.900.000 đ</p>
+            </div>
+        </div>
+
+        <!-- ITEM 4 -->
+        <div class="col-md-3">
+            <div class="promo-card shadow-sm">
+                <span class="promo-sale-tag">GIẢM 50%</span>
+                <img src="/images/hero-sofa.jpg" class="promo-img" alt="">
+                <h6 class="promo-name">Ghế Sofa Da SP0902-2-D1</h6>
+                <p class="promo-price-new">19.500.000 đ</p>
+                <p class="promo-price-old">39.000.000 đ</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ========== NỘI DUNG SẢN PHẨM ========== -->
+<section class="nt-category-strip">
+    <div class="container py-4">
+        <div class="row">
+            <!-- ======= TIÊU ĐỀ SECTION ======= -->
+            <div class="container mt-5 mb-3">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h3 class="fw-bold" style="color: #5a2d0c;">
+            <span style="border-left: 5px solid #5a2d0c; padding-left: 10px;">
+                NỘI THẤT TÂN CỔ ĐIỂN
+            </span>
+                    </h3>
+
+                    <a href="#" class="text-decoration-none" style="color:#5a2d0c; font-weight:600;">
+                        Xem tất cả »
+                    </a>
+                </div>
+            </div>
+
+            <!-- POSTER BÊN TRÁI -->
+            <div class="col-md-6">
+                <img src="/images/hero-table.jpg" class="img-fluid rounded shadow" alt="">
+            </div>
+
+                    <!-- LẶP SẢN PHẨM -->
+                    <div class="col-12 mb-3" th:each="p : ${products}">
+                        <div class="card border-0 shadow-sm">
+                            <div class="row g-0">
+                                <div class="col-4">
+                                    <img th:src="@{'/images/' + ${p.image}}" class="img-fluid rounded" alt="">
+                                </div>
+                                <div class="col-8">
+                                    <div class="card-body py-2">
+                                        <h5 class="card-title" th:text="${p.name}">Tên sản phẩm</h5>
+                                        <p class="text-danger fw-bold" th:text="${p.price} + ' ₫'">Giá: ...</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- END LẶP -->
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <h1 class="fs-3 mb-3">Danh sách bàn trà / kệ tivi</h1>
+
+    <a href="#" class="btn btn-warning mb-3">Tất cả</a>
+
+    <!-- chỗ này sau bạn hiển thị sản phẩm bằng th:each -->
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+</html>

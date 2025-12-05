@@ -1,0 +1,682 @@
+/* Font chung */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ---------- HEADER TRÊN ---------- */
+.nt-header-top {
+    background-color: #e1b466;  /* vàng giống web mẫu */
+    padding: 8px 0;
+}
+
+.nt-brand {
+    font-weight: 700;
+    font-size: 22px;
+    color: #4b1b05;
+}
+
+/* Ô tìm kiếm */
+.nt-search {
+    width: 40%;
+}
+
+.nt-search-input {
+    border-radius: 999px 0 0 999px;
+    border: none;
+}
+
+.nt-search-input:focus {
+    box-shadow: none;
+}
+
+.nt-search-btn {
+    border-radius: 0 999px 999px 0;
+    background-color: #4b1b05;
+    color: #fff;
+    border: none;
+}
+
+/* Khuyến mãi / giỏ hàng / hotline */
+.nt-top-link {
+    font-size: 14px;
+    color: #4b1b05;
+    text-decoration: none;
+}
+
+.nt-top-link:hover {
+    text-decoration: underline;
+}
+
+.nt-hotline {
+    background-color: #4b1b05;
+    color: #fff;
+    padding: 4px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.nt-hotline-label {
+    margin-right: 6px;
+    font-weight: 600;
+}
+
+/* ---------- MENU NÂU ---------- */
+.nt-menu {
+    background-color: #4b1b05;
+}
+
+.nt-menu-list {
+    list-style: none;
+    margin: 0;
+    padding: 8px 80px;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.nt-menu-list a {
+    color: #f7d49a;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.nt-menu-list a:hover {
+    color: #ffffff;
+}
+
+/* ---------- NỘI DUNG ---------- */
+main h1 {
+    font-weight: 600;
+}
+/* ================== BANNER ĐỎ COMBO ================== */
+
+.nt-hero {
+    background: #b11616;               /* đỏ đậm */
+    min-height: 420px;
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+}
+
+/* Nếu sau này bạn có background texture, dùng:
+.nt-hero {
+    background: #b11616 url("/images/bg-texture.png") center/cover no-repeat;
+}
+*/
+
+.nt-hero-inner {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* Nút mũi tên trái phải */
+.nt-hero-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    background: transparent;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.nt-hero-arrow-left {
+    left: 40px;
+}
+
+.nt-hero-arrow-right {
+    right: 40px;
+}
+
+/* Text COMBO */
+.nt-hero-text {
+    text-transform: uppercase;
+}
+
+.nt-hero-label {
+    font-size: 64px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    text-shadow: 0 4px 0 rgba(0,0,0,0.35);
+}
+
+.nt-hero-price {
+    font-size: 52px;
+    font-weight: 800;
+    color: #ffc51f;
+    text-shadow: 0 3px 0 rgba(0,0,0,0.35);
+    margin-top: 8px;
+}
+
+.nt-hero-sub {
+    margin-top: 14px;
+    font-size: 16px;
+}
+
+/* Hình sản phẩm */
+.nt-hero-images {
+    position: relative;
+    margin-top: 20px;
+}
+
+.nt-hero-sofa {
+    max-width: 100%;
+    margin-bottom: 10px;
+}
+
+.nt-hero-table {
+    max-width: 260px;
+    margin: 0 40px;
+}
+
+.nt-hero-stool {
+    max-width: 140px;
+}
+
+/* Dấu cộng */
+.nt-hero-plus {
+    position: absolute;
+    top: 55%;
+    left: 43%;
+    transform: translate(-50%, -50%);
+    font-size: 64px;
+    font-weight: 700;
+}
+
+.nt-hero-plus-right {
+    left: 75%;
+}
+
+/* ================== DÃY DANH MỤC Ô VUÔNG ================== */
+
+.nt-category-strip {
+    background: #f3f3f3;
+    padding: 20px 0 40px;
+}
+
+.nt-category-wrapper {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.nt-category-card {
+    flex: 1;
+    min-width: 150px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.nt-category-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 8px;
+    border-radius: 8px;
+    background: #e0a53c;      /* vàng nhạt */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    color: #4b1b05;
+}
+
+.nt-category-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #00509e;
+    line-height: 1.3;
+}
+
+/* Hover card */
+.nt-category-card:hover .nt-category-icon {
+    background: #ffb62b;
+}
+
+.nt-category-card:hover .nt-category-title {
+    color: #d9531f;
+}
+/* menu chính */
+.nt-menu {
+    background: #4A1F00;
+    padding: 10px 0;
+}
+
+.nt-menu-list {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.nt-menu-item a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 8px 5px;
+}
+
+/* dropdown */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    padding: 10px 0;
+    list-style: none;
+    min-width: 220px;
+    display: none;
+    border-radius: 6px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 8px 15px;
+    color: #333;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.dropdown-menu li:last-child a {
+    border-bottom: none;
+}
+
+.dropdown-menu li a:hover {
+    background: #f7f7f7;
+}
+
+/* hover để mở menu */
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+/* ============================= */
+/*  NỘI THẤT TÂN CỔ ĐIỂN        */
+/* ============================= */
+
+.nt-section {
+    padding: 40px 0;
+}
+
+/* Phần nền giống website mẫu (trắng, nổi bật trên nền đỏ phía trên) */
+.nt-classic {
+    background-color: #f8f8f8;
+}
+
+/* Banner bên trái */
+.nt-classic-banner {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.nt-classic-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.nt-classic-banner-overlay {
+    position: absolute;
+    inset: 0;
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.6), transparent 60%);
+    color: #fff;
+}
+
+.nt-classic-heading {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+.nt-classic-sub {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Thanh tiêu đề + nút Xem tất cả */
+.nt-classic-top {
+    margin-bottom: 12px;
+}
+
+.nt-classic-title {
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #333;
+}
+
+.nt-classic-more {
+    font-size: 14px;
+    color: #d68b1f;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+}
+
+.nt-classic-more span {
+    margin-left: 4px;
+}
+
+/* Card sản phẩm */
+.nt-classic-card {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.nt-classic-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+}
+
+.nt-classic-thumb img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.nt-classic-body {
+    padding: 10px 12px 12px;
+}
+
+.nt-classic-name {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 6px;
+    min-height: 40px; /* để tên 2 dòng vẫn đều */
+}
+
+.nt-classic-price {
+    font-size: 14px;
+    color: #555;
+}
+
+.nt-classic-price span {
+    font-weight: 700;
+    color: #d12727;
+}
+
+/* Responsive nhỏ hơn */
+@media (max-width: 767.98px) {
+    .nt-section {
+        padding: 24px 0;
+    }
+
+    .nt-classic-heading {
+        font-size: 20px;
+    }
+
+    .nt-classic-sub {
+        font-size: 14px;
+    }
+}
+/* ===== PROMO SECTION ===== */
+
+.promo-section {
+    max-width: 1300px;
+}
+
+.promo-header {
+    margin-bottom: 15px;
+}
+
+.promo-title {
+    font-size: 24px;
+    color: #5a2d0c;
+    font-weight: 700;
+}
+
+.promo-title-bar {
+    display: inline-block;
+    width: 5px;
+    height: 30px;
+    background: #5a2d0c;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.promo-box {
+    background-color: #d6b16a;
+    border-radius: 12px;
+}
+
+.promo-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    position: relative;
+}
+
+.promo-img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.promo-sale-tag {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #b30000;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.promo-name {
+    font-size: 14px;
+    color: #3a2a1a;
+    font-weight: 600;
+}
+
+.promo-price-new {
+    font-size: 18px;
+    font-weight: 700;
+    color: #8b0000;
+}
+
+.promo-price-old {
+    font-size: 14px;
+    color: gray;
+    text-decoration: line-through;
+}
+/* ====== MENU CHÍNH ====== */
+.nt-menu {
+    background: #4a1f00;          /* nâu đậm giống ảnh */
+}
+
+.nt-menu-list {
+    list-style: none;
+    margin: 0;
+    padding: 0 40px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    height: 50px;
+}
+
+.nt-menu-item {
+    position: relative;
+}
+
+.nt-menu-link {
+    color: #ffd26a;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 15px 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.nt-menu-link:hover {
+    color: #ffffff;
+}
+
+.nt-menu-arrow {
+    font-size: 10px;
+}
+
+/* ====== DROPDOWN ====== */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;              /* ngay dưới menu */
+    left: 0;
+    min-width: 230px;
+    background: #ffffff;
+    border-radius: 4px;
+    box-shadow:
+/* === CART WRAPPER === */
+.nt-cart-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+/* Khung giỏ hàng */
+ .nt-cart-wrapper {
+     position: relative;
+     display: inline-block;
+ }
+
+ /* Nút giỏ hàng */
+ .nt-cart-btn {
+     cursor: pointer;
+     display: flex;
+     align-items: center;
+     gap: 6px;
+     font-size: 16px;
+ }
+
+ .nt-cart-btn i {
+     font-size: 20px;
+ }
+
+ /* Popup giỏ hàng */
+ .nt-cart-popup {
+     display: none; /* QUAN TRỌNG: Ẩn mặc định */
+     position: absolute;
+     right: 0;
+     top: 40px;
+     width: 260px;
+     background: #fff7e6;
+     border: 1px solid #ddd;
+     padding: 20px;
+     border-radius: 6px;
+     box-shadow: 0px 4px 14px rgba(0,0,0,0.15);
+     z-index: 20;
+ }
+
+ /* Icon túi */
+ .nt-cart-empty-icon {
+     text-align: center;
+     font-size: 60px;
+     color: #c79a3a;
+ }
+
+ .nt-cart-empty-text {
+     text-align: center;
+     margin-top: 10px;
+     color: #7a5a2a;
+ }
+
+ /* Nút quay lại */
+ .nt-cart-back-btn {
+     display: block;
+     margin-top: 15px;
+     background: #f5b200;
+     text-align: center;
+     padding: 10px;
+     border-radius: 4px;
+     color: #fff;
+     font-weight: bold;
+     text-decoration: none;
+ }
+.cart-wrapper {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.cart-icon {
+    font-weight: bold;
+    color: #5a2d0c;
+}
+
+.cart-count {
+    background: red;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 50%;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.cart-dropdown {
+    position: absolute;
+    right: 0;
+    top: 35px;
+    width: 330px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.2);
+    display: none;
+    z-index: 999;
+}
+
+.cart-empty {
+    text-align: center;
+}
+.btn-back {
+    display: block;
+    margin-top: 15px;
+    background: #d7a34a;
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+.btn-back:hover {
+    background: #c38f39;
+}
+

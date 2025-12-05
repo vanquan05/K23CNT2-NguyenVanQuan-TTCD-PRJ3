@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${product.name}">Chi tiết sản phẩm</title>
+    <style>
+        body { font-family: Arial, sans-serif; background:#fafafa; }
+        .container { width: 80%; margin: 30px auto; display:flex; gap:30px; }
+        img { width: 420px; height: 300px; object-fit: cover; border-radius:8px; }
+        .price { color:#8b4513; font-size:22px; font-weight:bold; margin-top:10px; }
+        a.back { margin-left:10%; text-decoration:none; color:#333; }
+    </style>
+</head>
+<body>
+<a class="back" href="/products">&lt; Quay lại danh sách</a>
+<div class="container">
+    <img th:src="${product.imageUrl}">
+    <div>
+        <h1 th:text="${product.name}"></h1>
+        <div class="price">
+            Giá:
+            <span th:text="${#numbers.formatInteger(product.price, 0, 'POINT')}"></span> đ
+        </div>
+        <p style="margin-top:15px;">
+            Mô tả sản phẩm, chất liệu, kích thước, phù hợp với phòng khách hiện đại...
+        </p>
+    </div>
+</div>
+</body>
+</html>
